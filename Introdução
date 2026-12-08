@@ -1,0 +1,9 @@
+Caso não saiba o que é um jogo platinado, é um jogo em que voce tem todas as conquistas (ex. 10/10 conquistas)
+
+O programa também já veio com alguns jogos salvos no .txt para explorar mais facilmente as features:
+2 jogos genéricos (1 e 2) para retornar o valor true e false de "instalado". se o toString vai retornar "jogo: X; [...] instalado" ou "jogo: X; [...] não instalado)
+um jogo com nome errado (Terraria escrito Terraroa), para atualizar os dados do jogo.
+Um jogo com todas as conquistas (Hollow Knight) para aparecer nos jogos platinados.
+Um jogo sem nenhum problema em específico para servir de controle para testar o resto.
+
+Tirando isso, você pode adicionar, remover, atualizar jogos individualmente e limpar a lista inteira para deletar tudo instantâneamente.
